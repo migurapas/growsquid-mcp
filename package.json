@@ -1,0 +1,20 @@
+{
+  "name": "growsquid-mcp",
+  "version": "0.1.0",
+  "description": "MCP server with free SEO and AI search tools from Growsquid: website check, AI crawler check, llms.txt generator, snippet length and fancy text.",
+  "type": "module",
+  "bin": { "growsquid-mcp": "src/index.js" },
+  "main": "src/index.js",
+  "files": ["src"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Pascal Migura (https://growsquid.com)",
+  "homepage": "https://growsquid.com",
+  "repository": { "type": "git", "url": "git+https://github.com/migurapas/growsquid-mcp.git" },
+  "keywords": ["mcp", "model-context-protocol", "seo", "aeo", "llms.txt", "claude", "ai-agents"],
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}
